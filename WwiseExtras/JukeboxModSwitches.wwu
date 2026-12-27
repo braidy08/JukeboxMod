@@ -8,6 +8,8 @@
 						<Switch Name="finalcharge" ID="{76BCF0AC-91D9-4E3F-B987-491CA03A0689}"/>
 						<Switch Name="default" ID="{27CCF708-A3C2-4B8F-8B6C-F1D216025A12}"/>
 						<Switch Name="firstresponders" ID="{225F8FAA-5997-4D18-BDBA-2792AF8BAC5C}"/>
+						<Switch Name="search" ID="{8D0553BE-3DF9-46BD-9524-6F762263CE91}"/>
+						<Switch Name="negotiation" ID="{C06B8959-450E-41EC-8ECE-B70E0923843E}"/>
 					</ChildrenList>
 				</SwitchGroup>
 			</ChildrenList>

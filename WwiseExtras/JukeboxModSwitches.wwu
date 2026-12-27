@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{1AC5E23C-8E1F-47CD-A51B-57D6DA21053D}" SchemaVersion="119">
+	<Switches>
+		<WorkUnit Name="JukeboxModSwitches" ID="{1AC5E23C-8E1F-47CD-A51B-57D6DA21053D}" PersistMode="Standalone">
+			<ChildrenList>
+				<SwitchGroup Name="music_switch_jukebox" ID="{6E75ED92-9FF9-4552-96B5-A4AD3A176EDB}">
+					<ChildrenList>
+						<Switch Name="finalcharge" ID="{76BCF0AC-91D9-4E3F-B987-491CA03A0689}"/>
+						<Switch Name="default" ID="{27CCF708-A3C2-4B8F-8B6C-F1D216025A12}"/>
+						<Switch Name="firstresponders" ID="{225F8FAA-5997-4D18-BDBA-2792AF8BAC5C}"/>
+					</ChildrenList>
+				</SwitchGroup>
+			</ChildrenList>
+		</WorkUnit>
+	</Switches>
+</WwiseDocument>

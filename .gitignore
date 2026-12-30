@@ -72,3 +72,9 @@ Plugins/*/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+# added this so i can just use a symlink junction instead of a pre-commit hook
+WwiseExtras/*
+!WwiseExtras/*/
+WwiseExtras/*/**
+!WwiseExtras/*/*Jukebox*.wwu

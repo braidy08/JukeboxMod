@@ -12,6 +12,19 @@
 						<Switch Name="negotiation" ID="{C06B8959-450E-41EC-8ECE-B70E0923843E}"/>
 					</ChildrenList>
 				</SwitchGroup>
+				<SwitchGroup Name="jukebox_health_switch" ID="{5E53FB30-75D5-4C8E-B3C5-CB31D9DE1FED}">
+					<ChildrenList>
+						<Switch Name="lowhealth" ID="{F924C0EE-6D49-42CC-8CC0-E086F13E5DF8}"/>
+						<Switch Name="normal" ID="{F98E4DF1-4EFD-469E-97ED-64DA2A34CC84}"/>
+					</ChildrenList>
+				</SwitchGroup>
+				<SwitchGroup Name="jukebox_revive_switch" ID="{23DC711A-80DF-42C4-86A5-84F03E0BDA5D}">
+					<ChildrenList>
+						<Switch Name="norevives" ID="{290D73CC-923B-4DA3-ADCF-1A0621BAADDE}"/>
+						<Switch Name="finalrevive" ID="{41B31F5C-EC08-4A2A-956F-D5DDA00C5ED3}"/>
+						<Switch Name="default" ID="{5B3E8DDB-EE1F-488E-89A3-4793F17560FA}"/>
+					</ChildrenList>
+				</SwitchGroup>
 			</ChildrenList>
 		</WorkUnit>
 	</Switches>

@@ -3,7 +3,7 @@
 	<GameParameters>
 		<WorkUnit Name="JukeboxModParameters" ID="{9F6453A3-69EC-426B-AB31-C0F0F4D53F28}" PersistMode="Standalone">
 			<ChildrenList>
-				<GameParameter Name="Jukebox_healthLeft" ID="{6876BB39-075C-46E6-BA2F-39EE15293BED}"/>
+				<GameParameter Name="jukebox_health_left" ID="{6876BB39-075C-46E6-BA2F-39EE15293BED}"/>
 			</ChildrenList>
 		</WorkUnit>
 	</GameParameters>

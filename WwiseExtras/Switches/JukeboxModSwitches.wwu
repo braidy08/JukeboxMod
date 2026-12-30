@@ -13,10 +13,38 @@
 					</ChildrenList>
 				</SwitchGroup>
 				<SwitchGroup Name="jukebox_health_switch" ID="{5E53FB30-75D5-4C8E-B3C5-CB31D9DE1FED}">
+					<PropertyList>
+						<Property Name="UseGameParameter" Type="bool" Value="True"/>
+					</PropertyList>
 					<ChildrenList>
 						<Switch Name="lowhealth" ID="{F924C0EE-6D49-42CC-8CC0-E086F13E5DF8}"/>
 						<Switch Name="normal" ID="{F98E4DF1-4EFD-469E-97ED-64DA2A34CC84}"/>
 					</ChildrenList>
+					<SwitchOnRTPC>
+						<GameParameterRef Name="jukebox_health_left" ID="{6876BB39-075C-46E6-BA2F-39EE15293BED}"/>
+						<Curve Name="" ID="{9C49D250-7DFE-4F03-885C-65FBFEB735AC}">
+							<PropertyList>
+								<Property Name="Flags" Type="int32" Value="65537"/>
+							</PropertyList>
+							<PointList>
+								<Point>
+									<XPos>0</XPos>
+									<YPos>1</YPos>
+									<Flags>5</Flags>
+								</Point>
+								<Point>
+									<XPos>25</XPos>
+									<YPos>2</YPos>
+									<Flags>0</Flags>
+								</Point>
+								<Point>
+									<XPos>100</XPos>
+									<YPos>2</YPos>
+									<Flags>37</Flags>
+								</Point>
+							</PointList>
+						</Curve>
+					</SwitchOnRTPC>
 				</SwitchGroup>
 				<SwitchGroup Name="jukebox_revive_switch" ID="{23DC711A-80DF-42C4-86A5-84F03E0BDA5D}">
 					<ChildrenList>

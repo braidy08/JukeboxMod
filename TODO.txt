@@ -1,0 +1,1 @@
+make the save logic not atrocious because it's a pain to add new settings and maybe port the settings to the PDML settings

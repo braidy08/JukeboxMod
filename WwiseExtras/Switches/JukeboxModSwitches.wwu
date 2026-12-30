@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{1AC5E23C-8E1F-47CD-A51B-57D6DA21053D}" SchemaVersion="119">
+	<Switches>
+		<WorkUnit Name="JukeboxModSwitches" ID="{1AC5E23C-8E1F-47CD-A51B-57D6DA21053D}" PersistMode="Standalone">
+			<ChildrenList>
+				<SwitchGroup Name="music_switch_jukebox" ID="{6E75ED92-9FF9-4552-96B5-A4AD3A176EDB}">
+					<ChildrenList>
+						<Switch Name="finalcharge" ID="{76BCF0AC-91D9-4E3F-B987-491CA03A0689}"/>
+						<Switch Name="default" ID="{27CCF708-A3C2-4B8F-8B6C-F1D216025A12}"/>
+						<Switch Name="firstresponders" ID="{225F8FAA-5997-4D18-BDBA-2792AF8BAC5C}"/>
+						<Switch Name="search" ID="{8D0553BE-3DF9-46BD-9524-6F762263CE91}"/>
+						<Switch Name="negotiation" ID="{C06B8959-450E-41EC-8ECE-B70E0923843E}"/>
+					</ChildrenList>
+				</SwitchGroup>
+				<SwitchGroup Name="jukebox_health_switch" ID="{5E53FB30-75D5-4C8E-B3C5-CB31D9DE1FED}">
+					<PropertyList>
+						<Property Name="UseGameParameter" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Switch Name="lowhealth" ID="{F924C0EE-6D49-42CC-8CC0-E086F13E5DF8}"/>
+						<Switch Name="normal" ID="{F98E4DF1-4EFD-469E-97ED-64DA2A34CC84}"/>
+					</ChildrenList>
+					<SwitchOnRTPC>
+						<GameParameterRef Name="jukebox_health_left" ID="{6876BB39-075C-46E6-BA2F-39EE15293BED}"/>
+						<Curve Name="" ID="{9C49D250-7DFE-4F03-885C-65FBFEB735AC}">
+							<PropertyList>
+								<Property Name="Flags" Type="int32" Value="65537"/>
+							</PropertyList>
+							<PointList>
+								<Point>
+									<XPos>0</XPos>
+									<YPos>1</YPos>
+									<Flags>5</Flags>
+								</Point>
+								<Point>
+									<XPos>25</XPos>
+									<YPos>2</YPos>
+									<Flags>0</Flags>
+								</Point>
+								<Point>
+									<XPos>100</XPos>
+									<YPos>2</YPos>
+									<Flags>37</Flags>
+								</Point>
+							</PointList>
+						</Curve>
+					</SwitchOnRTPC>
+				</SwitchGroup>
+				<SwitchGroup Name="jukebox_revive_switch" ID="{23DC711A-80DF-42C4-86A5-84F03E0BDA5D}">
+					<ChildrenList>
+						<Switch Name="norevives" ID="{290D73CC-923B-4DA3-ADCF-1A0621BAADDE}"/>
+						<Switch Name="finalrevive" ID="{41B31F5C-EC08-4A2A-956F-D5DDA00C5ED3}"/>
+						<Switch Name="default" ID="{5B3E8DDB-EE1F-488E-89A3-4793F17560FA}"/>
+					</ChildrenList>
+				</SwitchGroup>
+			</ChildrenList>
+		</WorkUnit>
+	</Switches>
+</WwiseDocument>
